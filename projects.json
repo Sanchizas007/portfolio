@@ -153,10 +153,6 @@
     "icon": "icons/shiftq.jpg",
     "links": [
       {
-        "label": "Open app",
-        "url": "https://app.shiftq.app/"
-      },
-      {
         "label": "Website",
         "url": "https://shiftq.app/en.html"
       }
