@@ -50,14 +50,13 @@
     const live = projects.filter(p => p.status === 'live').length;
     $('board-count').textContent = projects.length ? `${live} DEPARTED` : 'BOARDING SOON';
 
-    let shown = projects.filter(p => p.featured).slice(0, 7);
-    if (!shown.length) shown = projects.slice(0, 7);
-    const items = shown.length
-      ? shown.map(p => ({ n: p.boardName || p.name, g: PLATFORMS[p.platform].num, s: STATUS[p.status].label, c: STATUS[p.status].color }))
-      : [1, 2, 3].map(g => ({ n: 'Next departure', g: String(g), s: 'Soon', c: STATUS.dev.color }));
+    /* every project, in the same order as projects.json: name · platform · status */
+    const items = projects.length
+      ? projects.map(p => ({ n: p.boardName || p.name, g: p.platformLabel || PLATFORMS[p.platform].card, s: STATUS[p.status].label, c: STATUS[p.status].color }))
+      : [1, 2, 3].map(() => ({ n: 'Next departure', g: '—', s: 'Soon', c: STATUS.dev.color }));
 
     items.forEach((r, i) => rows.append(
-      h('li', { class: 'row', style: { animationDelay: (i * 0.12).toFixed(2) + 's' } },
+      h('li', { class: 'row', style: { animationDelay: Math.min(i * 0.12, 1.2).toFixed(2) + 's' } },
         h('span', { class: 'cell cell-n' }, r.n),
         h('span', { class: 'cell cell-g' }, r.g),
         h('span', { class: 'cell cell-s', style: { color: r.c } }, r.s))

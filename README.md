@@ -12,7 +12,6 @@ All projects live in [`projects.json`](projects.json); adding a release means ad
   "language": "Swift · SwiftUI",
   "status": "live",
   "description": "One or two sentences.",
-  "featured": true,
   "boardName": "Short name for the hero board (optional)",
   "screenshots": ["img/example-1.png", "img/example-2.png"],
   "links": [
