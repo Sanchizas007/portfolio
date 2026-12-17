@@ -168,7 +168,7 @@
     "platformLabel": "Browser",
     "language": "JavaScript",
     "status": "live",
-    "description": "A pixel-art platformer set in a foundry: ride the lifts through three floors, time your moves around vents and patrolling guards, collect three energy modules and open the exit. Plays right in the browser, on desktop and phone.",
+    "description": "A pixel-art platformer about a robot escaping an industrial complex: ten levels from three to twelve floors, lifts, patrolling guards, and a workshop where you spend parts on one of twenty weapons. English and Russian, plays in the browser on desktop and phone.",
     "icon": "icons/robo.jpg",
     "links": [
       {
