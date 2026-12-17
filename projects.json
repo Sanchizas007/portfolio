@@ -180,5 +180,24 @@
       "stage": "#1d3b44",
       "stamp": "#ffffff"
     }
+  },
+  {
+    "name": "NUMEN",
+    "platform": "web",
+    "platformLabel": "Web app",
+    "language": "JavaScript",
+    "status": "live",
+    "description": "An interactive observatory of numbers. Enter a name and a birth date and it builds an orbital map, an Aleksandrov psychomatrix, nine-year cycles, a compatibility score for two people and a luck planner. All calculated in the browser, in English and Russian.",
+    "icon": "icons/numen.jpg",
+    "links": [
+      {
+        "label": "Open",
+        "url": "https://aesthetic-unicorn-fad496.netlify.app"
+      }
+    ],
+    "theme": {
+      "stage": "#34421f",
+      "stamp": "#ffffff"
+    }
   }
 ]
