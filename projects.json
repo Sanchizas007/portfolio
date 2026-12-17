@@ -124,5 +124,23 @@
       "stage": "#2e456b",
       "stamp": "#ffffff"
     }
+  },
+  {
+    "name": "Eightlap",
+    "platform": "ios",
+    "language": "Swift",
+    "status": "live",
+    "description": "Turns the finish time you want for an eight-run, eight-station race into a plan down to the second, then shows how far your training is from it.",
+    "icon": "icons/eightlap.jpg",
+    "links": [
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/app/id6824196668"
+      }
+    ],
+    "theme": {
+      "stage": "#1c121d",
+      "stamp": "#ffffff"
+    }
   }
 ]
