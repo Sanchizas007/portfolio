@@ -142,5 +142,28 @@
       "stage": "#1c121d",
       "stamp": "#ffffff"
     }
+  },
+  {
+    "name": "ShiftQ",
+    "platform": "web",
+    "platformLabel": "PWA",
+    "language": "TypeScript",
+    "status": "live",
+    "description": "A shift scheduler for cafés, shops and salons: build the rota in minutes, let the team swap shifts and book time off. Installable web app in 25 languages.",
+    "icon": "icons/shiftq.jpg",
+    "links": [
+      {
+        "label": "Open app",
+        "url": "https://app.shiftq.app/"
+      },
+      {
+        "label": "Website",
+        "url": "https://shiftq.app/en.html"
+      }
+    ],
+    "theme": {
+      "stage": "#453e75",
+      "stamp": "#ffffff"
+    }
   }
 ]
