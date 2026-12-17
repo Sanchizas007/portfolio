@@ -161,5 +161,28 @@
       "stage": "#453e75",
       "stamp": "#ffffff"
     }
+  },
+  {
+    "name": "Robo",
+    "platform": "game",
+    "platformLabel": "Browser",
+    "language": "JavaScript",
+    "status": "live",
+    "description": "A pixel-art platformer set in a foundry: ride the lifts through three floors, time your moves around vents and patrolling guards, collect three energy modules and open the exit. Plays right in the browser, on desktop and phone.",
+    "icon": "icons/robo.jpg",
+    "links": [
+      {
+        "label": "Play",
+        "url": "https://sanchizas007.itch.io/robo"
+      },
+      {
+        "label": "Source",
+        "url": "https://github.com/Sanchizas007/Robo"
+      }
+    ],
+    "theme": {
+      "stage": "#1d3b44",
+      "stamp": "#ffffff"
+    }
   }
 ]
