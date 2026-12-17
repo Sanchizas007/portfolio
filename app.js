@@ -124,8 +124,9 @@
   function link(p, l) {
     const label = String(l.label || '').slice(0, 40);
     const url = urlOk(l.url);
+    const ext = /^https?:\/\//i.test(url);
     return url
-      ? h('a', { class: 'lk', href: url, 'data-track': 'project_link_click', 'data-project': p.name, 'data-label': label }, label + ' ↗')
+      ? h('a', { class: 'lk', href: url, target: ext ? '_blank' : null, rel: ext ? 'noopener noreferrer' : null, 'data-track': 'project_link_click', 'data-project': p.name, 'data-label': label }, label + ' ↗')
       : h('span', { class: 'off' }, label);
   }
 
