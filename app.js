@@ -114,6 +114,13 @@
     return h('div', { class: cls }, h('div', { class: 'ph-in' }, inner));
   }
 
+  function appIcon(p, src) {
+    return [
+      h('img', { class: 'icon-glow', src, alt: '', 'aria-hidden': 'true', loading: 'lazy' }),
+      h('img', { class: 'app-icon', src, alt: `${p.name} app icon`, width: 512, height: 512, loading: 'lazy' })
+    ];
+  }
+
   function link(p, l) {
     const label = String(l.label || '').slice(0, 40);
     const url = urlOk(l.url);
@@ -130,13 +137,15 @@
       '--stage': colorOk(t.stage, THEME.stage), '--stamp': colorOk(t.stamp, THEME.stamp),
       '--screen': colorOk(t.screen, THEME.screen), '--ink': colorOk(t.ink, THEME.ink), '--acc': colorOk(t.accent, THEME.accent)
     };
+    const icon = urlOk(p.icon);
     const links = Array.isArray(p.links) ? p.links.slice(0, 3) : [];
     return h('article', { class: 'pass', style: vars },
       h('div', { class: 'pass-bar' }, h('span', null, 'BOARDING PASS'), h('span', null, 'NO. ' + String(i + 1).padStart(2, '0'))),
       h('div', { class: 'stage' },
         h('div', { class: 'stamp' }, st.label),
-        phone('a', p, vars, shots[0]),
-        phone('b', p, vars, shots[1] || shots[0])),
+        icon
+          ? appIcon(p, icon)
+          : [phone('a', p, vars, shots[0]), phone('b', p, vars, shots[1] || shots[0])]),
       h('div', { class: 'perf', 'aria-hidden': 'true' }, h('i')),
       h('div', { class: 'pass-body' },
         h('h4', { class: 'pass-name' }, p.name),

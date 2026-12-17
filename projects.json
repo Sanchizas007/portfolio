@@ -1,1 +1,128 @@
-[]
+[
+  {
+    "name": "Tintaq",
+    "platform": "ios",
+    "language": "Swift",
+    "status": "live",
+    "description": "Digital consent forms for tattoo studios. Health answers, ID and signature become one PDF that stays on the phone, behind Face ID.",
+    "icon": "icons/tintaq.jpg",
+    "links": [
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/app/id6816622509"
+      }
+    ],
+    "theme": {
+      "stage": "#252528",
+      "stamp": "#ffffff"
+    }
+  },
+  {
+    "name": "Sunfold",
+    "platform": "ios",
+    "language": "Swift",
+    "status": "live",
+    "description": "A fasting timer built around one ring. Five phases explained honestly, a streak calendar, and an optional weight trend with no goals or verdicts.",
+    "icon": "icons/sunfold.jpg",
+    "links": [
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/app/id6801442221"
+      }
+    ],
+    "theme": {
+      "stage": "#6f4820",
+      "stamp": "#ffffff"
+    }
+  },
+  {
+    "name": "WageFuse",
+    "platform": "ios",
+    "language": "Swift",
+    "status": "live",
+    "description": "A paycheck audit for hourly electricians. Log shifts, overtime and per diem, then compare what you should earn with what the stub says.",
+    "icon": "icons/wagefuse.jpg",
+    "links": [
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/app/id6816728359"
+      }
+    ],
+    "theme": {
+      "stage": "#162134",
+      "stamp": "#ffffff"
+    }
+  },
+  {
+    "name": "Beltkeep",
+    "platform": "ios",
+    "language": "Swift",
+    "status": "live",
+    "description": "A training journal for Brazilian jiu-jitsu. Log a class in 20 seconds, search years of notes, and track 160+ Gi and No-Gi techniques.",
+    "icon": "icons/beltkeep.jpg",
+    "links": [
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/app/id6826521256"
+      }
+    ],
+    "theme": {
+      "stage": "#151218",
+      "stamp": "#ffffff"
+    }
+  },
+  {
+    "name": "Sunplot",
+    "platform": "ios",
+    "language": "Swift",
+    "status": "live",
+    "description": "Measures how many hours of real sun a garden bed gets. Trace the skyline with the camera and it counts only the light that actually arrives.",
+    "icon": "icons/sunplot.jpg",
+    "links": [
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/app/id6808525914"
+      }
+    ],
+    "theme": {
+      "stage": "#52341d",
+      "stamp": "#ffffff"
+    }
+  },
+  {
+    "name": "Mentryq",
+    "platform": "ios",
+    "language": "Swift",
+    "status": "live",
+    "description": "A maintenance tracker for small engines and outdoor gear. Set service intervals by hours, miles or time and see what is due next.",
+    "icon": "icons/mentryq.jpg",
+    "links": [
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/app/id6814086588"
+      }
+    ],
+    "theme": {
+      "stage": "#605d5c",
+      "stamp": "#ffffff"
+    }
+  },
+  {
+    "name": "Renuqo",
+    "platform": "ios",
+    "language": "Swift",
+    "status": "live",
+    "description": "Keeps every document with an expiry date in one place and reminds you before each one runs out: passports, licences, certificates.",
+    "icon": "icons/renuqo.jpg",
+    "links": [
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/app/id6813784539"
+      }
+    ],
+    "theme": {
+      "stage": "#2e456b",
+      "stamp": "#ffffff"
+    }
+  }
+]

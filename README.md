@@ -25,5 +25,6 @@ All projects live in [`projects.json`](projects.json); adding a release means ad
 
 - `platform`: `ios`, `web`, `game` or `desktop` (`platformLabel` overrides the label on the card, e.g. `macOS`).
 - `status`: `live` (Departed), `review` (Boarding), `dev` (Scheduled), `tool` (Depot).
-- `screenshots`: up to two images in `img/`. Without them the card shows abstract phones painted with `theme`.
+- `icon`: a square app icon in `icons/` (about 176 px JPEG is enough). When set, the card shows the icon on the `theme.stage` colour instead of phones.
+- `screenshots`: up to two images in `img/`. Without `icon` or `screenshots` the card shows abstract phones painted with `theme`.
 - A link without `url` is shown as a plain label (for example "Waiting for App Review").
