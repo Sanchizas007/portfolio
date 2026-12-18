@@ -199,5 +199,25 @@
       "stage": "#34421f",
       "stamp": "#ffffff"
     }
+  },
+  {
+    "name": "Nightfall Hunter",
+    "boardName": "Nightfall",
+    "platform": "game",
+    "platformLabel": "Browser",
+    "language": "GDScript · Godot",
+    "status": "live",
+    "description": "An isometric vampire-hunting action RPG. Five-minute runs against hordes of ghouls and bats, three upgrades to pick from on every level-up, five lands with a boss at the end of each, and Nosferatu himself on his throne. Two brothers to play, gear to collect, free in the browser.",
+    "icon": "icons/nightfall-hunter.jpg",
+    "links": [
+      {
+        "label": "Play",
+        "url": "https://sanchizas007.itch.io/nightfall-hunter"
+      }
+    ],
+    "theme": {
+      "stage": "#3a1219",
+      "stamp": "#ffffff"
+    }
   }
 ]
